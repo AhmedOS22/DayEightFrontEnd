@@ -1,0 +1,62 @@
+*{
+
+}
+header{
+    text-align : center;
+    background-color : hsl(0, 12%, 75%);
+    padding : 25px;
+}
+.navbar ul{
+    list-style-type : none;
+    background-color : hsla(150, 6%, 13%, 0.531);
+    padding : 0px;
+    margin : 0px;
+    overflow : hidden;
+}
+.navbar a{
+    color : white;
+    text-decoration : none;
+    padding : 15px;
+    display : block;
+    text-align : center;
+    float : left;
+}
+.navbar a:hover{
+    background-color : hsla(158, 8%, 41%, 0.531);
+}
+aside{
+    width : 25%;
+    float : left;
+    padding : 10px;
+}
+section{
+    width : 25%;
+    float : left;
+    padding : 10px;
+}
+article{
+    width : 25%;
+    float : left;
+    padding : 10px;
+}
+footer{
+    display : block;
+    clear : both;
+    text-align : center;
+    background-color : hsl(0, 12%, 75%);
+    padding : 5px;
+}
+@media screen and (max-width : 600px) {
+    aside , article , section {
+         width : 100%;
+    }   
+}
+div{
+    display : inline-block;
+    border : 1px solid red;
+    margin : 5px;
+    align-items: center;
+}
+div:hover{
+    border : 1px solid rgb(37, 11, 76);
+}
